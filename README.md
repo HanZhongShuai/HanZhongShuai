@@ -28,6 +28,6 @@ I'm transitioning from mobile engineering into AI application engineering. I car
 
 2015–2026 · iOS engineer at Beijing Laixi Technology. Sole iOS owner of LivU; led modularization and message data-layer work, RTC access-layer rework and Flutter 0→1 delivery for DesiLive.
 
-[Email](mailto:hzs92@qq.com) · WeChat: `HAN1314SHUAI` · Phone: +86 137 1825 5022
+[Email](mailto:hzs92@qq.com) · WeChat: `HAN1314SHUAI`
 
 [GitHub](https://github.com/HanZhongShuai) · [Portfolio](https://hanzhongshuai.github.io/ai/) · [Old blog](https://hanzhongshuai.github.io/)
